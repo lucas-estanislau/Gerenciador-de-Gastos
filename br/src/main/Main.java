@@ -1,7 +1,11 @@
 package main;
 
+import entities.GerenciadorDeGastos;
+
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        GerenciadorDeGastos gastos = new GerenciadorDeGastos();
+
+        gastos.inserirGastos();
     }
 }
